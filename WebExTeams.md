@@ -54,7 +54,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, IBot bot
         app.UseDeveloperExceptionPage();
     }
 
-    app.StartSparkBot(bot.RegisterTestPlugin());
+    app.StartSparkBot(bot);
     app.UseMvc();
 }
 ```
