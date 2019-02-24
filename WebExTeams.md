@@ -30,8 +30,9 @@ WebHost.CreateDefaultBuilder(args)
 ```
 
 ## Step 4 - Changing the DI pattern .net core uses.
-Navigate to ```Startup.cs``` and add the following using statement:
+Navigate to ```Startup.cs``` and add the following using statements:
 ``` CSharp
+using BotsDotNet;
 using BotsDotNet.WebExTeams;
 ```
 
