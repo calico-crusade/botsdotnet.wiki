@@ -20,24 +20,4 @@ BotsDotNet has a few default interfaces that are implemented regardless of the p
 ## General use
 Each platform has it's own login method, so that part isn't abstracted into the common library. More information on logging into each platform can be found in the platform's documentation.
 
-### Plugin Creation
-A basic plugin requires a wrapping class implementing ```IPlugin``` and a method with an attribute of ```Command``` specified. An example below:
-``` CSharp
-using BotsDotNet;
-using System.Threading.Tasks;
-
-namespace SomePluginLibrary
-{
-	public class SomePlugin : IPlugin
-	{
-		[Command("!test")]
-		public void TestMethod()
-		{
-			Console.WriteLine("Plugin !test has been run!");
-		}
-	}
-}
-```
-The plugin declared above will run any time someone runs the command "!test". The plugin will simply write ```Plugin !test has been run!``` in the console.
-
-For more advanced plugin usage, check out the Plugin documentation!
+For plugin usage, check out the Plugin documentation!
