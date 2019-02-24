@@ -1,0 +1,1 @@
+BotsDotNet - MIT - [Palringo](https://github.com/calico-crusade/botsdotnet/wiki/Palringo) - [Discord](https://github.com/calico-crusade/botsdotnet/wiki/Discord) - [WebEx Teams](https://github.com/calico-crusade/botsdotnet/wiki/WebExTeams) - [Plugins](https://github.com/calico-crusade/botsdotnet/wiki/Plugins)
