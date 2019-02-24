@@ -49,7 +49,7 @@ Out side of the data types listed above, any type specified will be resolved usi
 
 ## More complex example
 The following example of a plugin shows the true extent of the plugin system.
-```
+``` CSharp
 using BotsDotNet;
 using System.Threading.Tasks;
 
