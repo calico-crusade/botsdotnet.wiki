@@ -32,7 +32,7 @@ The plugin declared above will run any time someone runs the command "!test". Th
 ```Command``` attribute tells the system to look for a specific phrase coming at the beginning of any message. Once the command has been triggered, the method below it will be executed. The ```Command``` attribute has a couple of restrictive properties that allow you to control who/what has access to the specific plugin;
 * ```Comparitor``` is the phrase the bot will look for
 * ```MessageType``` lets you restrict the command to either Group messages or Private messages.
-* ```Restriction``` lets you specific 1 or more [Restriction](https://github.com/calico-crusade/botsdotnet/wiki/Restriction) against the plugin.
+* ```Restriction``` lets you specify 1 or more [Restriction](https://github.com/calico-crusade/botsdotnet/wiki/Restriction) against the plugin.
 * ```Platform``` lets you specify if you want the plugin to just work for a specific platform.
 * ```Description``` lets you describe the plugin in a short phrase, this can be used to build dynamic help messages.
 
