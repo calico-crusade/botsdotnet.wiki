@@ -4,7 +4,8 @@ This library provides the ability to write plugins for bots targeting a few diff
 ## Terminology
 * ```Platform``` represents the application you're writing plugins for (Palringo, Discord, WebEx Teams, ect)
 * ```Bot``` represents the account that is auto-responding to messages on a platform
-* ```Plugin``` represents a ```Bot```'s ability to respond to a specific command with an action
+* ```Command``` represents an action the ```Bot``` takes when a specific key phrase is said
+* ```Plugin``` represents a logical grouping of ```Command```'s.
 * ```User``` represents another user on the platform
 * ```Group``` represents a collection of users (2+) chatting, in Discord these are channels, in Palringo they are groups and in WebEx Teams they are spaces or rooms.
 * ```Output Library``` represents one of the libraries used to customize BotsDotNet for a platform (BotsDotNet.Discord, BotsDotNet.Palringo, ect)
