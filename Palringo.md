@@ -1,5 +1,17 @@
 # Palringo
-Example of how to login using the Palringo BotsDotNet implementation
+Creating your first Palringo bot in BotsDotNet
+
+## Step 1 - Create a console application
+Create a console application in visual studio, it can either be .net framework or .net core.
+
+## Step 2 - Installation
+Install the BotsDotNet.Palringo package from Nuget
+```
+PM> Install-Package BotsDotNet.Palringo 
+```
+
+## Step 3 - Logging the bot in
+Modify the Program.cs file to look something like the following;
 
 ``` CSharp
 using BotsDotNet.Palringo;
@@ -31,3 +43,6 @@ namespace MyAwesomePalringoBot
 	}
 }
 ```
+
+## Step 4 - $$
+Go make some awesome bots!
