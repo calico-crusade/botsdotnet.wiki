@@ -5,7 +5,7 @@ Creating your first Palringo bot in BotsDotNet
 Create a console application in visual studio, it can either be .net framework or .net core.
 
 ## Step 2 - Installation
-Install the BotsDotNet.Palringo package from Nuget
+Install the [BotsDotNet.Palringo](https://www.nuget.org/packages/BotsDotNet.Palringo/) package from Nuget
 ```
 PM> Install-Package BotsDotNet.Palringo 
 ```
