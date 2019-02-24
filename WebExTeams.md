@@ -60,7 +60,11 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, IBot bot
 ```
 
 ## Step 5 - Changing the config
-Navigate to the ```appsettings.json``` file. Change it to match the following
+Navigate to the ```appsettings.json``` file. 
+
+Right click on the ```appsettings.json``` file in your solution explorer, click on "Properties" and then change "Copy to Output Directory" to ```Copy if newer``` or ```Copy always```
+
+Change it to match the following:
 ``` json
 {
 		"SparkConfig": {
