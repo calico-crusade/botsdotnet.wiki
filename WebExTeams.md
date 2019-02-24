@@ -11,7 +11,7 @@ Create a asp.net core WebAPI Project in Visual Studios;
 6. Hit OK and let Visual Studio create the asp.net core web API
 
 ## Step 2 - Installation
-Install the BotsDotNet.WebExTeams package from Nuget
+Install the [BotsDotNet.WebExTeams](https://www.nuget.org/packages/BotsDotNet.WebExTeams/) package from Nuget
 ```
 PM> Install-Package BotsDotNet.WebExTeams
 ```
