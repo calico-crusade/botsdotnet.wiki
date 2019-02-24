@@ -2,7 +2,7 @@
 Below is an example of how to use the Discord BotsDotNet implementation
 
 ``` CSharp
-using BotsDotNet;
+using BotsDotNet.Discord;
 using System.Threading.Tasks;
 
 namespace MyAwesomeDiscordBot
