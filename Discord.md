@@ -5,7 +5,7 @@ Creating your first Discord bot in BotsDotNet
 Create a console application in visual studio, it can either be .net framework or .net core.
 
 ## Step 2 - Installation
-Install the BotsDotNet.Discord package from Nuget
+Install the [BotsDotNet.Discord](https://www.nuget.org/packages/BotsDotNet.Discord/) package from Nuget
 ```
 PM> Install-Package BotsDotNet.Discord
 ```
